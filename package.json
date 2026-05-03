@@ -13,7 +13,7 @@
   "dependencies": {
     "pegjs": "^0.10.0",
     "simple-plist": "^0.2.1",
-    "uuid": "3.0.1"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "nodeunit": "^0.11.0"
